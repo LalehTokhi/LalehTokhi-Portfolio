@@ -103,17 +103,8 @@
       formStatus.textContent = emailField.validity.typeMismatch ? 'Please enter a valid email address.' : 'Please complete each required field before continuing.';
       return;
     }
-    const recipient = document.querySelector('[data-email-link]').getAttribute('href').replace(/^mailto:/i, '');
-    if (!recipient) {
-      formStatus.textContent = 'The contact email address is not configured.';
-      return;
-    }
-    const values = new FormData(form);
-    const subject = String(values.get('subject')).trim();
-    const message = `From: ${String(values.get('name')).trim()} (${String(values.get('email')).trim()})\n\n${String(values.get('message')).trim()}`;
-    formStatus.textContent = 'Your email app is opening with the message ready to send.';
+    formStatus.textContent = 'This form does not send messages. Use GitHub or LinkedIn to get in touch.';
     formStatus.classList.add('success');
-    window.location.href = `mailto:${recipient}?subject=${encodeURIComponent(subject)}&body=${encodeURIComponent(message)}`;
   });
 
   document.querySelector('#year').textContent = String(new Date().getFullYear());

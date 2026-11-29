@@ -11,7 +11,7 @@ A custom single-page portfolio presenting Laleh Tokhi’s creative practice, fro
 - Larger, readable skills organized into development and graphic design groups.
 - Five custom CSS project previews, interactive category filters, and accessible project detail dialogs.
 - Responsive skills and learning sections that preserve accurate education details.
-- Contact form validation with a prefilled `mailto:` handoff; there is no server-side message delivery.
+- Contact form validation with a clear notice that messages are not sent; GitHub and LinkedIn remain available for contact.
 - Keyboard focus states, reduced-motion support, and progressive scroll reveals.
 - Static files and relative paths for GitHub Pages deployment.
 
@@ -44,7 +44,7 @@ The provided portrait is `images/profile.JPG` (uppercase extension). The HTML pa
 
 ## Contact details
 
-The contact email is `Lalehtokhi1266@gmail.com`. Update the contact link in `index.html` if this address changes. The form validates name, email, subject, and message, then opens the visitor’s email application with the text filled in. It does not submit to a server.
+No email address is published on the site. The form validates name, email, subject, and message, but does not send or store submissions. Visitors can connect through the GitHub and LinkedIn links.
 
 ## Update project links
 
